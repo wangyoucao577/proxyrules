@@ -80,6 +80,7 @@
 ||yuque.com
 ||deepseek.com
 ||sharepoint.com
+||bytedance.com
 !--------------AutoProxy Whitelist at CN---------------
 
 
